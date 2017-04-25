@@ -2,7 +2,7 @@
 
 * [[ Home ]]
 * [[ Installation ]]
-    * [[ Composer | Installation-Composer ]]
+    * [[ GitHub | Installation ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 * [[ Samples ]]
 * [[ Adding Configuration | Adding-Configuration ]]
