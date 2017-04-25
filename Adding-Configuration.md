@@ -3,7 +3,7 @@ It's important to configure the .NET SDK with your credentials, and other inform
 ## Instructions
 * In order to utilize the .NET SDKs, several required static settings must be configured 
 in `.NET App.config`(see sample below). 
-```cs
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <appSettings>
