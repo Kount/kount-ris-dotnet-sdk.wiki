@@ -22,22 +22,22 @@ for Windows and Windows Server.
 
 ## Steps
 ![Kount](images/folder-structure.jpg)
-1. Option 1: Run `build_sdk.bat` under `builds` folder (*see image above*).
+1. **Option 1**: Run `build_sdk.bat` under `builds` folder (*see image above*).
     Before running `build_sdk.bat` change *paths settings* in `zipBuild.ps1`(PS script file).
-    * Visual Studio 2013
-    ```js
+    * ***Visual Studio 2013***
+    ```ps
     # Paths settings for VS 2013
     $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio 12.0" 
     $MSBuildPath = "C:\Program Files (x86)\MSBuild\12.0\Bin"
     ```
-    * Visual Studio 2015
-    ```js
+    * ***Visual Studio 2015***
+    ```ps
     # Paths settings for VS 2015
     $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio 14.0" 
     $MSBuildPath = "C:\Program Files (x86)\MSBuild\14.0\Bin"
     ```
-    * Visual Studio 2017 (Community edition)
-    ```js
+    * ***Visual Studio 2017 (Community edition)***
+    ```ps
     # Paths settings for VS 2017
     $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community" 
     $MSBuildPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin"
@@ -45,7 +45,7 @@ for Windows and Windows Server.
 > [!NOTE]
 > Visual Studio 2017 (Professional or Enterprise) has other paths settings.
 
-2. Option 2: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
+2. **Option 2**: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
 
 ## Next Step
 * [[Samples|Samples]]
