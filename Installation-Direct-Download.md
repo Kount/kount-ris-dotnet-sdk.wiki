@@ -1,8 +1,8 @@
-If you do not want to use composer, you can grab the SDK zip that contains Paypal PHP Rest API SDK with all its dependencies with it.
+If you do not want to use GitHub repo, you can grab the **SDK zip** that contains `Kount .NET RIS SDK` with all its dependencies with it.
 
 ## Instructions
 1. Download latest/desired release zip file starting with `Sdk-Ris-Dotnet-[Version]-*.zip` from the [Releases Section](https://github.com/Kount/kount-ris-dotnet-sdk/releases)
-1. TODO...
+2. Follow build steps in the section [[How to build|Installation]].
 
 ## Next Step
 * [[Samples | Samples]]

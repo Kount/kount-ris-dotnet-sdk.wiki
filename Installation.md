@@ -13,11 +13,39 @@ How to build?
 2. .NET Framework 4.6 (docFX dependency)
     *  [[DocFX|https://dotnet.github.io/docfx/index.html]] is documentation generation tool for API reference.
 3. [[Visual Studio 2013 or above(2015 or 2017)|https://www.visualstudio.com/downloads/]]
+4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
+for Windows and Windows Server.
 
-![Kount](images/folder-structure.jpg)
+> [!NOTE]
+> Installing Visual Studio you get PowerShell installation.
+
+
 ## Steps
-1. 
-2. 
+![Kount](images/folder-structure.jpg)
+1. Option 1: Run `build_sdk.bat` under `builds` folder (*see image above*).
+    Before running `build_sdk.bat` change *paths settings* in `zipBuild.ps1`(PS script file).
+    * Visual Studio 2013
+    ```js
+    # Paths settings for VS 2013
+    $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio 12.0" 
+    $MSBuildPath = "C:\Program Files (x86)\MSBuild\12.0\Bin"
+    ```
+    * Visual Studio 2015
+    ```js
+    # Paths settings for VS 2015
+    $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio 14.0" 
+    $MSBuildPath = "C:\Program Files (x86)\MSBuild\14.0\Bin"
+    ```
+    * Visual Studio 2017 (Community edition)
+    ```js
+    # Paths settings for VS 2017
+    $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community" 
+    $MSBuildPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin"
+    ```
+> [!NOTE]
+> Visual Studio 2017 (Professional or Enterprise) has other paths settings.
+
+2. Option 2: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
 
 ## Next Step
 * [[Samples|Samples]]
