@@ -9,8 +9,8 @@ How to build?
 =============
 
 ## Prerequisites
-1. .NET Framework 4.5 or above (Kount RIS .NET SDK dependency)
-2. .NET Framework 4.6 (docFX dependency)
+1. [[.NET Framework 4.5|https://www.microsoft.com/en-us/download/details.aspx?id=30653]] or above (Kount RIS .NET SDK dependency)
+2. [[.NET Framework 4.6|https://www.microsoft.com/en-us/download/details.aspx?id=48130]] (docFX dependency)
     *  [[DocFX|https://dotnet.github.io/docfx/index.html]] is documentation generation tool for API reference.
 3. [[Visual Studio 2013 or above(2015 or 2017)|https://www.visualstudio.com/downloads/]]
 4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
