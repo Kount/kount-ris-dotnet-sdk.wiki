@@ -3,7 +3,7 @@ TODO... This page should talk about the samples that are run (the integration te
 Basic Connectivity Tests
 ------------------------
 
-## 1. Mode Q call with one cart item. 
+## Mode Q call with one cart item. 
 * One rule triggered, 
 * approval status of `REVIEW` is returned
 
@@ -45,7 +45,7 @@ public void RisQOneItemRequiredFieldsOneRuleReview()
 
 ```
 
-## 2. Mode Q call with multiple items in cart.
+## Mode Q call with multiple items in cart.
 * two rules triggered,
 * an optional fields included,
 * approval status of `DECLINED` is returned
