@@ -23,7 +23,8 @@ for Windows and Windows Server.
 ## Steps
 ![Kount](images/folder-structure.jpg)
 1. **Option 1**: Run `build_sdk.bat` under `builds` folder (*see image above*).
-    Before running `build_sdk.bat` change *paths settings* in `zipBuild.ps1`(PS script file).
+    Before running `build_sdk.bat` change *paths settings* in `zipBuild.ps1`(PS script file) 
+    according to the installed VS version.
     * ***Visual Studio 2013***
     ```ps
     # Paths settings for VS 2013
