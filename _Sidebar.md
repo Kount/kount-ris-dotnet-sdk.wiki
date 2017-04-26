@@ -1,13 +1,13 @@
 **Getting Started**
 
 * [[ Home ]]
+    [[Other Kount RIS SDK implementations|Home#other-kount-ris-sdk-implementations]]
 * [[ Installation ]]
     * [[ Prerequisites | Installation#prerequisites ]]
-    * [[ Steps | Installation#steps ]]
+    * [[ Build Steps | Installation#steps ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 * [[ Samples ]]
-    * [[ Mode Q call with one cart item.|Samples#1.mode]]
-    * [[ Mode Q call with multiple items in cart.|Samples#2.mode ]]
+    * [[Basic Connectivity Tests|Samples#basic-connectivity-tests]]
 * [[ Adding Configuration | Adding-Configuration ]]
 * [[ Making Your First Call | Making-First-Call ]]
 * [[ Verification | Verification ]]
