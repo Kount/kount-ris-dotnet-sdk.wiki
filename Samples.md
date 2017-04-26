@@ -1,4 +1,8 @@
-TODO... This page should talk about the samples that are run (the integration tests) when the SDK is built, or that can be run by a separate command (e.g. `phpunit --configuration phpunit.xml`)
+
+Test Helper  
+-----------
+
+Common definitions for all tests (Please refer to [TestHelper class](TestHelper_class.md) for details).
 
 Basic Connectivity Tests
 ------------------------
