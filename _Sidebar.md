@@ -2,7 +2,8 @@
 
 * [[ Home ]]
 * [[ Installation ]]
-    * [[ GitHub | Installation ]]
+    * [[ Prerequisites | Installation#prerequisites ]]
+    * [[ Steps | Installation#steps ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 * [[ Samples ]]
 * [[ Adding Configuration | Adding-Configuration ]]
