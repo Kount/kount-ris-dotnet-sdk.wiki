@@ -34,8 +34,8 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `CUSTOMER_ID`  | `SetKountCentralCustomerId` |                    |                    | :white_check_mark: | :white_check_mark: |                    |                    |
 | `PTYP`         |                             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
 | `IPAD`         | `SetIpAddress`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
-| `MACK`         | `SetMack`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: |                  | :white_check_mark: | :white_check_mark: |
-| `TRAN`         | `SetTransactionId`          |                    |                    |                    |                  | :white_check_mark: | :white_check_mark: |
+| `MACK`         | `SetMack`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
+| `TRAN`         | `SetTransactionId`          |                    |                    |                    |                    | :white_check_mark: | :white_check_mark: |
 | `PROD_TYPE`    |                             |                    |                    |                    |                    |                    |                    |
 | `PROD_ITEM`    |                             |                    |                    |                    |                    |                    |                    |
 | `PROD_QUANT`   |                             |                    |                    |                    |                    |                    |                    |
