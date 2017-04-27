@@ -1,6 +1,6 @@
 It's important to configure the SDK with your credentials, and other information.
 
-### Configuration prerequisites and requirements
+## Configuration prerequisites and requirements
 
 Before you make your RIS call, you need to have received (or created) the following data from Kount:
 * Merchant ID, 6-digit integer, referenced as `Ris.MerchantId` in code snippets
@@ -8,7 +8,7 @@ Before you make your RIS call, you need to have received (or created) the follow
 * API key, a JWT key used for authentication, `Ris.API.Key`
 * Hashing SALT phrase used to encrypt sensitive data, `Ris.Khash.Salt`
 
-## Instructions
+### Instructions
 An **`App.config`** file should be created containing basic configuration for the
 `Kount RIS .NET SDK`. Please make sure to set the `merchant ID` and the `RIS URL`
 correctly before using the SDK. A sample file is shown below.
