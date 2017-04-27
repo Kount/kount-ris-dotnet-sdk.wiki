@@ -24,6 +24,8 @@
     * [[ Prerequisites and requirements | Adding-Configuration#configuration-prerequisites-and-requirements ]]
     * [[ Instructions | Adding-Configuration#instructions ]]
 * [[ Making Your First Call | Making-First-Call ]]
+    * [[ `C#` Example for RIS | Making-First-Call#c-example-for-ris ]]
+    * [[ Explanation | Making-First-Call#explanation-of-the-request ]]
 * [[ Verification | Verification ]]
 * [[ Go Live | Go-Live ]]
 
