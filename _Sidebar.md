@@ -20,15 +20,16 @@
         * [[Test 10|Samples#10--mode-x-call-submits-updated-values]]
         * [[Test 11|Samples#11-approval-status-of-approved-returned]]
     * [[ Test Helper|Samples#test-helper ]]
-* [[Advanced documentation|Advanced]]
-  * [[Requests and their parameters|Request-types]]
-    * [[Request types|Request-types#request-types]]
-    * [[Mandatory Parameters|Request-types#mandatory-parameters]]
+* [[ Adding Configuration | Adding-Configuration ]]    
 * [[ Making Your First Call | Making-First-Call ]]
 * [[ Verification | Verification ]]
 * [[ Go Live | Go-Live ]]
 
 **Configurations**
 
+* [[Advanced documentation|Advanced]]
+  * [[Requests and their parameters|Request-types]]
+    * [[Request types|Request-types#request-types]]
+    * [[Mandatory Parameters|Request-types#mandatory-parameters]]
 * [[ Logging ]]
 * [[ Curl Options ]]
