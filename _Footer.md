@@ -1,2 +1,2 @@
-![logo](images/favicon.ico)  [Site Map](http://www.kount.com/site-map)
----
+![logo](images/favicon.ico)  
+[Java Repository](https://github.com/Kount/kount-ris-java-sdk)   [Site Map](http://www.kount.com/site-map)
