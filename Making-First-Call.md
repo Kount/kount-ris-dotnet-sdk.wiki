@@ -1,8 +1,7 @@
-### Creating request objects
+## Creating request objects
 There are two types of requests that can be performed through the SDK -- `Inquiry` and `Update`. Those have various modes which will be discussed later on.
 
-`C#` EXAMPLE FOR RIS
-====================
+## `C#` Example for RIS
 
 Here is a **minimal** `C#` example for making the RIS call using our current `.NET SDK`.
 
