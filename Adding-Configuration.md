@@ -1,8 +1,8 @@
-It's important to configure the .NET SDK with your credentials, and other information.
-
 ## Instructions
-* In order to utilize the .NET SDKs, several required static settings must be configured 
-in `.NET App.config`(see sample below). 
+An App.config file should be created containing basic configuration for the
+`Kount RIS .NET SDK`. Please make sure to set the `merchant ID` and the `RIS URL`
+correctly before using the SDK. A sample file is shown below.
+
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
@@ -11,7 +11,9 @@ in `.NET App.config`(see sample below).
     <add key="Ris.MerchantId" value="999666" />
      
     <add key="Ris.Url" value="https://risk.test.kount.net" />
-   
+
+    <add key="Ris.API.Key" value="zI1NiJ9.eyJpc3MiOiI5OTk2NjYiLCJhdWQiOiJLb3VudC4xIiwiaWF0IjoxNDg4NTYzMzgzLCJz" />
+  
     <add key="LOG.LOGGER" value="SIMPLE" />
     <!--
     Logging level for SimpleLogger if it is enabled.
@@ -31,6 +33,18 @@ in `.NET App.config`(see sample below).
   </appSettings>
 </configuration>
 ```
+The table below describes the required static settings found in the SDK:
+
+| Data             | Size   | Description                                      |Example                |
+|:----------------:|:------:|:-------------------------------------------------|----------------------:|
+| `Ris.MerchantId` | 6      | Six digit identifier issued by Kount.            |999666                 |
+| `Ris.Url`        | na     | HTTPS URL path to the company’s servers provided in boarding documentation from Kount. |`https://risk.test.kount.net` |
+| `Ris.API.Key`    | Varies | API Key value copied from clipboard - originating from API Key page within Agent Web Console. | Alpha/Numeric hashed value provided by Kount |
+| `LOG.LOGGER`     | na     | Specifies which logger to use: SIMPLE or NOP.    |`SIMPLE`               |
+| `LOG.SIMPLE.PATH`| na     | SimpleLogger log path. This is the directory where the log file will be located.    |`C:\Logs`               |
+
+
+
 
 ## Next Step
 * [[Making First Call | Making-First-Call]]
