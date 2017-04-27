@@ -43,11 +43,11 @@ Console.WriteLine("RESPONSE: " + response.ToString());
 
 Here is a short description of what's going on during request creation, following the numbered comments in code
 
-`1`: Create masked inquiry with `CARD` payment, and populate the setters.  In this case we don't use `SALT phrase` and hashing method.
-`2`: Setting the request mode. As mentioned previously, there are several request modes and `InquiryType.ModeQ` is the most used one. Please check the [[Advanced|Advanced]] page for more information on request modes.  
-`3`: Setting a session identifier. This ID should be unique for a 30-day span and is used to track all changes regarding the purchase described in the request. More information on the [[Advanced|Advanced]] page.  
-`4`: IP address of the customer. The merchant can discover it or it can be obtained through the [[Data Collector|Data Collector]] service.  
-`5`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
+`1`:  Create masked inquiry with `CARD` payment, and populate the setters.  In this case we don't use `SALT phrase` and hashing method.
+`2`:  Setting the request mode. As mentioned previously, there are several request modes and `InquiryType.ModeQ` is the most used one. Please check the [[Advanced|Advanced]] page for more information on request modes.  
+`3`:  Setting a session identifier. This ID should be unique for a 30-day span and is used to track all changes regarding the purchase described in the request. More information on the [[Advanced|Advanced]] page.  
+`4`:  IP address of the customer. The merchant can discover it or it can be obtained through the [[Data Collector|Data Collector]] service.  
+`5`:  The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
 
 ---
 Next step: Get to know what Kount RIS is returning at the [[Response description]] section.  
