@@ -35,5 +35,5 @@
   * [[Requests and their parameters|Request-types]]
     * [[Request types|Request-types#request-types]]
     * [[Mandatory Parameters|Request-types#mandatory-parameters]]
-* [[ Logging ]]
+* [[ Logging|Logging ]]
 * [[ Curl Options ]]
