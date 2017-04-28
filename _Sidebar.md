@@ -1,4 +1,4 @@
-**Getting Started**
+#### **Getting Started**
 
 * [[ Home ]]
     * [[Other Kount RIS SDK implementations|Home#other-kount-ris-sdk-implementations]]
@@ -29,11 +29,18 @@
 * [[ Verification | Verification ]]
 * [[ Go Live | Go-Live ]]
 
-**Configurations**
+#### **Going deeper**
 
 * [[Advanced documentation|Advanced]]
-  * [[Requests and their parameters|Request-types]]
-    * [[Request types|Request-types#request-types]]
-    * [[Mandatory Parameters|Request-types#mandatory-parameters]]
+  * [[Requests and their parameters|Request-types-and-Parameters]]
+    * [[Request types|Request-Types-and-Parameters#request-types]]
+    * [[Mandatory Parameters|Request-Types-and-Parameters#mandatory-parameters]]
+    * [[Optional Parameters|Request-Types-and-Parameters#optional-parameters]]
+    * [[User-defined Fields|Request-Types-and-Parameters#user-defined-fields]]
+  * [[Kount Data Collector|Data-Collector]]
+    * [[Description|Data-Collector#feature-description]]
+    * [[Data Collector Requirements|Data-Collector#requirements]]
+  * [[Session-related Parameters|Session-related-Parameters]]
+  * [[List of supported payment types|Payment-Types]]
 * [[ Logging|Logging ]]
-* [[ Curl Options ]]
+
