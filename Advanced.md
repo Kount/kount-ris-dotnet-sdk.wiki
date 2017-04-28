@@ -26,22 +26,22 @@ As of *SDK version 5.0.0* all payment tokens are hashed (one-way encryption) pri
 A code sampele of using `KHASH`([[ Test Helper|Samples#test-helper ]]):
 
 ```cs
-        /// <summary>
-        /// Create inquiry with CARD payment
-        /// </summary>
-        /// <param name="cardNumber">card number</param>
-        /// <param name="sid">session id</param>
-        /// <param name="orderNum">order number</param>
-        /// <returns>inquiry</returns>
-        public static Inquiry CreateInquiry(string cardNumber, out string sid, out string orderNum)
-        {
-            // create inquiry with default settings
-            Inquiry inquiry = DefaultInquiry(out sid, out orderNum);
-            // hashing card number    
-            inquiry.SetCardPayment(cardNumber);
+/// <summary>
+/// Create inquiry with CARD payment
+/// </summary>
+/// <param name="cardNumber">card number</param>
+/// <param name="sid">session id</param>
+/// <param name="orderNum">order number</param>
+/// <returns>inquiry</returns>
+public static Inquiry CreateInquiry(string cardNumber, out string sid, out string orderNum)
+{
+    // create inquiry with default settings
+    Inquiry inquiry = DefaultInquiry(out sid, out orderNum);
+    // hashing card number    
+    inquiry.SetCardPayment(cardNumber);
 
-            return inquiry;
-        }
+    return inquiry;
+}
 ```
 
 * **MASK** - ability to pass the first six and last four of a credit card filled in with XXXs.   
@@ -54,20 +54,20 @@ In *SDK version 6.9.5* is implemented new method `Request.SetCardPaymentMasked(s
 A code sampele of using `MASK`([[ Test Helper|Samples#test-helper ]]):
 
 ```cs
-        /// <summary>
-        /// Create masked inquiry with CARD payment
-        /// </summary>
-        /// <param name="cardNumber">card number</param>
-        /// <param name="sid">session id</param>
-        /// <param name="orderNum">order number</param>
-        /// <returns>masked inquiry</returns>
-        public static Inquiry CreateInquiryMasked(string cardNumber, out string sid, out string orderNum)
-        {
-            // create inquiry with default settings
-            Inquiry inquiry = DefaultInquiry(out sid, out orderNum);
-            // mask card number    
-            inquiry.SetCardPaymentMasked(cardNumber);
+/// <summary>
+/// Create masked inquiry with CARD payment
+/// </summary>
+/// <param name="cardNumber">card number</param>
+/// <param name="sid">session id</param>
+/// <param name="orderNum">order number</param>
+/// <returns>masked inquiry</returns>
+public static Inquiry CreateInquiryMasked(string cardNumber, out string sid, out string orderNum)
+{
+    // create inquiry with default settings
+    Inquiry inquiry = DefaultInquiry(out sid, out orderNum);
+    // mask card number    
+    inquiry.SetCardPaymentMasked(cardNumber);
 
-            return inquiry;
-        }
+    return inquiry;
+}
 ```
