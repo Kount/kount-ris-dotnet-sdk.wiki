@@ -1,3 +1,4 @@
+[[images/kount-logo.png]]  
 **Welcome to the SDK .NET wiki!**
 
 On these pages, we present in simple steps the installation, configuration and usage of the SDK..
@@ -5,11 +6,14 @@ On these pages, we present in simple steps the installation, configuration and u
 ## First Step
 * [[Installing the SDK|Installation]]
 
+## Advanced
+* [[Advanced features and parameter documentation|Advanced]]
+
 ## Latest Updates
 * Some news here...
  
 ## Quick Links
-* Link to github.io home page for .NET SDK.
+**TODO**
 
 ## Other Kount RIS SDK implementations
 Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside .NET, Java and PHP are supported.

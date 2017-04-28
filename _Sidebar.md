@@ -1,7 +1,6 @@
 #### **Getting Started**
 
 * [[ Home ]]
-    * [[Other Kount RIS SDK implementations|Home#other-kount-ris-sdk-implementations]]
 * [[ Installation ]]
     * [[ Prerequisites | Installation#prerequisites ]]
     * [[ Build Steps | Installation#steps ]]
@@ -26,8 +25,6 @@
 * [[ Making Your First Call | Making-First-Call ]]
     * [[ `C#` Example for RIS | Making-First-Call#c-example-for-ris ]]
     * [[ Explanation | Making-First-Call#explanation-of-the-request ]]
-* [[ Verification | Verification ]]
-* [[ Go Live | Go-Live ]]
 
 #### **Going deeper**
 
@@ -42,5 +39,7 @@
     * [[Data Collector Requirements|Data-Collector#requirements]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[List of supported payment types|Payment-Types]]
+  * [[RIS Payment Encryption Options|Advanced#ris-payment-encryption-options]]
 * [[ Logging|Logging ]]
+* [[Troubleshooting]]
 
