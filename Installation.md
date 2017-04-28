@@ -16,7 +16,7 @@ How to build?
 4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
 for Windows and Windows Server.
 
-> :heavy_exclamation_mark: Installing Visual Studio you get PowerShell installation.
+> :information_source: Installing Visual Studio you get PowerShell installation.
 
 
 ## Steps
@@ -42,8 +42,8 @@ for Windows and Windows Server.
     $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community" 
     $MSBuildPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin"
     ```
-    
-> :exclamation: Visual Studio 2017 (Professional or Enterprise) has other paths settings.
+
+> :information_source: Visual Studio 2017 (Professional or Enterprise) has other paths settings.
 
 2. **Option 2**: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
 
