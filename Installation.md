@@ -42,8 +42,6 @@ for Windows and Windows Server.
     $VSPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community" 
     $MSBuildPath = "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\15.0\Bin"
     ```
-> [!NOTE]
-> Visual Studio 2017 (Professional or Enterprise) has other paths settings.
 
 2. **Option 2**: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
 
