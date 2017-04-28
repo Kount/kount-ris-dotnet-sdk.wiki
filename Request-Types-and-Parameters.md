@@ -48,13 +48,13 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 
 The *Kount RIS Dotnet SDK* provides a huge number of optional request parameters to increase precision when making a decision about a given purchase / order.
 
-Only the most interesting parameters will be mentioned here. A comprehensive listing of all SDK-set parameters can be found on the javadoc pages for `Request`, `Inquiry`, and `Update` classes.
+Only the most interesting parameters will be mentioned here. A comprehensive listing of all SDK-set parameters can be found on the .netDoc pages for `Request`, `Inquiry`, and `Update` classes.
 
-* `AUTH`: Authorization Status returned to merchant from processor. Acceptable values for the `AUTH` field are `A` for Authorized or `D` for Decline. In orders where `AUTH = A` will aggregate towards order velocity of the persona while orders where `AUTH = D` will decrement the velocity of the persona.
-* `AVST`: Address Verification System Street verification response returned to merchant from processor. Acceptable values are `M` for match, `N` for no-match, or `X` for unsupported or unavailable.
-* `AVSZ`: Address Verification System Zip Code verification response returned to merchant from processor. Acceptable values are `M` for match, `N` for no match, or `X` for unsupported or unavailable.
-* `CVVR`: Card Verification Value response returned to merchant from processor. Acceptable values are `M` for match, `N` for no-match, or `X` unsupported or unavailable.
-* `LAST4`: Last 4 numbers of Credit Card Value.
+* **`AUTH`**: Authorization Status returned to merchant from processor. Acceptable values for the `AUTH` field are `A` for Authorized or `D` for Decline. In orders where `AUTH = A` will aggregate towards order velocity of the persona while orders where `AUTH = D` will decrement the velocity of the persona.
+* **`AVST`**: Address Verification System Street verification response returned to merchant from processor. Acceptable values are `M` for match, `N` for no-match, or `X` for unsupported or unavailable.
+* **`AVSZ`**: Address Verification System Zip Code verification response returned to merchant from processor. Acceptable values are `M` for match, `N` for no match, or `X` for unsupported or unavailable.
+* **`CVVR`**: Card Verification Value response returned to merchant from processor. Acceptable values are `M` for match, `N` for no-match, or `X` unsupported or unavailable.
+* **`LAST4`**: Last 4 numbers of Credit Card Value.
 
 ### User-defined fields
 

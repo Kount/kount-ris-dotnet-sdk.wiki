@@ -67,8 +67,7 @@ The table below describes the required static settings found in the SDK:
 | `LOG.SIMPLE.PATH`| na     | SimpleLogger log path. This is the directory where the log file will be located.    |`C:\Logs`               |
 
 
-> :note:
-> If `LOG.SIMPLE.PATH` log path not exist, it'll be created dynamically.
+> :heavy_exclamation_mark: If `LOG.SIMPLE.PATH` log path not exist, it'll be created dynamically.
 
 
 ## Next Step

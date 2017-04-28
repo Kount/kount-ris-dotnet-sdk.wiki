@@ -16,7 +16,7 @@ How to build?
 4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
 for Windows and Windows Server.
 
-> :note: Installing Visual Studio you get PowerShell installation.
+> :heavy_exclamation_mark: Installing Visual Studio you get PowerShell installation.
 
 
 ## Steps
