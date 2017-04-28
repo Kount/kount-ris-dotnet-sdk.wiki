@@ -47,5 +47,6 @@ for Windows and Windows Server.
 
 2. **Option 2**: Open `KountSdk.sln` in *Visual Studio* and build `KountSdk.sln`.
 
+---
 ## Next Step
 * [[Samples|Samples]]
