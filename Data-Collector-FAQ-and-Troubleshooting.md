@@ -36,6 +36,7 @@ obfuscates the communication between Kount and the customer.
 **Q:** *Why an iframe?*   
     If a user were to source the page there would be no mention of Kount in the source. It also eliminates the possibility of being indexed by various search engines or crawlers.
  
+**Q:** *Why are there two files in the iframe?*   
     The logo.gif file is a fallback in case iframes have been disabled or the browser does not support iframes.
  
 **Q:** *Are both the iframe and image required?*   
