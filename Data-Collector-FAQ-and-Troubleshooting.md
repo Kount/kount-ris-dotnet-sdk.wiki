@@ -8,14 +8,14 @@ _Quick links_
 
 #### General:
 
-**Q:** *Where do I get the Merchant ID?*
+**Q:** *Where do I get the Merchant ID?*   
     A Sandbox Boarding Information document will be sent following the initial kick-off call with the Merchant ID and URLs associated with the DC and RIS processes. A separate document for production will be sent with the production service URLs once the test transaction have been certified.
 
 **Q:** *Why does Kount require a redirect?*  
     The redirect gathers device information without interfering with the order process. The redirect also
 obfuscates the communication between Kount and the customer.
  
-**Q:** *How do I receive a login to the AWC?*
+**Q:** *How do I receive a login to the AWC?*   
     Kount will create the initial administrator user. Once the user has been created an automated e-mail will be sent requesting a password creation.
  
 **Q:** *Should I send production traffic to the test environment to test with?*  
@@ -33,16 +33,15 @@ obfuscates the communication between Kount and the customer.
 **Q:** *Does it matter where the iframe shows up on the web page?*  
     No, this is left to the merchant to decide.
  
-**Q:** *Why an iframe?*
+**Q:** *Why an iframe?*   
     If a user were to source the page there would be no mention of Kount in the source. It also eliminates the possibility of being indexed by various search engines or crawlers.
  
-**Q:** *Why are there two files in the iframe?*
     The logo.gif file is a fallback in case iframes have been disabled or the browser does not support iframes.
  
-**Q:** *Are both the iframe and image required?*
+**Q:** *Are both the iframe and image required?*   
     Yes both are required to ensure that a connection is made by the customer device.
  
-**Q:** *Why don’t I just use the image, we don’t have any iframes anywhere else on our site.*
+**Q:** *Why don’t I just use the image, we don’t have any iframes anywhere else on our site.*   
     The manner in which iframes are handled by browsers provides greater insight to Kount.
  
 **Q:** *Why do the .htm and .gif files get interpreted as server side code?*  
@@ -73,7 +72,7 @@ obfuscates the communication between Kount and the customer.
 **Q:** *Why does the merchant need to give Kount the path to an image for the redirection?*  
     Kount must have this path to finish the 302 redirect for the image to load. If the path has not been supplied to Kount a broken image icon will be displayed on the merchant page.
  
-**Q:** Does the image need to be accessible via the Internet?  
+**Q:** *Does the image need to be accessible via the Internet?*  
     Yes the image must be publicly available from the Internet.
  
 **Q:** *Why does the path need to be HTTPS?*  

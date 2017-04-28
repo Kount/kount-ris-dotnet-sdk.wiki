@@ -5,4 +5,5 @@ An important use of the RIS response is the ability to view any warnings or erro
 If Kount [[Data Collector]] was used to collect customer information, the `KAPT` field can be checked to determine if this process was successful. `KAPT = Y` means successful, `KAPT = N` means the process was unsuccessful. 
 
 ---
-Next step: Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
+## Next step: 
+* Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
