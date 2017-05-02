@@ -14,11 +14,11 @@ On these pages, we present in simple steps the installation, configuration and u
     * SALT phrase configurable as a setting(key-value) in `app.config`
 
 * Version `6.4.0` changes, 03/30/2017
-    * Secure communication between client and server now using TLS v1.2
-    * Added Power Shell scripts for easier compilation, build, unit and integration tests, .net documentation generation, and packaging
+    * Secure communication between client and server now using **TLS v1.2**
+    * Added `Power Shell` scripts for easier compilation, build, unit and integration tests, .net documentation generation, and packaging
     * General source code improvements and modernization
-    * Using DocFX documentation generation tool(ver. 2.16.0) for API reference. 
-    * General .net framework enhancements to 4.5(.NET framework 4.5 or later is recommended).
+    * Using `DocFX` documentation generation tool (*ver. 2.16.0*) for API reference. 
+    * General .net framework enhancements to 4.5 (.NET framework 4.5 or later is recommended).
 
 * Version `6.3.0` changes, 02/24/2015
     * Added support for API key authentication. Client certificate validation is still supported,
