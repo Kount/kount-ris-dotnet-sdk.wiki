@@ -5,8 +5,8 @@ Here's a list of all used RIS warning and error codes.
 ### RIS Warning and Error Codes
 
 
-| RIS Response Code | Warning/Error Label      | Description                                                      |
-|:-------------|:-------------------|:-----------------------------------------------------------------------------|
+| Response Code | Warning/Error Label      | Description                                                           |
+|:----------|:-------------------|:----------------------------------------------------------------------------------|
 |201	| `MISSING_VERS`	|Missing version of Kount, this is built into SDK but must be supplied by merchant if not using the SDK            |
 |202	| `MISSING_MODE`	|The mode type for post is missing Refer to Risk Inquiry Service Modes section of this document                    |
 |203	| `MISSING_MERC`	|The six digit Merchant ID was not sent                                                                            |
