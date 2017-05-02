@@ -1,8 +1,7 @@
 RIS Warning and Error Codes
 ---------------------------
 
-| RIS Response | Warning/Error Label      | Brief Description                                                     |
-| Keys         |                          |                                                                       |
+| RIS Response Keys | Warning/Error Label      | Brief Description                                                     |
 |:-------------|:-------------------------|:----------------------------------------------------------------------|
 |201	| MISSING_VERS	|Missing version of Kount, this is built into SDK but must be supplied by merchant if not using the SDK            |
 |202	| MISSING_MODE	|The mode type for post is missing Refer to Risk Inquiry Service Modes section of this document                    |
