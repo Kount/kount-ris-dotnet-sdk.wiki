@@ -11,7 +11,8 @@ On these pages, we present in simple steps the installation, configuration and u
 ## Update Log
 
 * Version `6.5.0-SNAPSHOT`, mm/dd/yyyy
-    * SALT phrase configurable as a setting(key-value) in `app.config`
+    * SALT phrase configurable as a setting(key-value) in `app.config`.
+    Set `Ris.Khash.Salt` in your `app.config` file for this to work.
 
 * Version `6.4.0` changes, 03/30/2017
     * Secure communication between client and server now using **TLS v1.2**
@@ -22,7 +23,7 @@ On these pages, we present in simple steps the installation, configuration and u
 
 * Version `6.3.0` changes, 02/24/2015
     * Added support for API key authentication. Client certificate validation is still supported,
-    but is now deprecated. Set Ris.API.Key in your app config file for this to work.
+    but is now deprecated. Set `Ris.API.Key` in your `app.config` file for this to work.
     * EPTOK new field gets auto-populated when setting a credit card payment. Kount only saves this
     if the merchant has certain 3rd party call-outs enabled.
 
