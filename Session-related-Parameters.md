@@ -1,5 +1,3 @@
-**TODO**
-SESS, TRAN, data collector does what, inquiry/update dependency
 
 There are a few parameters responsible for maintaining connection between linked interactions with the RIS. They are transported as a part of the `Request/Response` objects during standard RIS communication.
 

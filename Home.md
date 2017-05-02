@@ -32,7 +32,8 @@ On these pages, we present in simple steps the installation, configuration and u
     * Added support for new 'Kount Central' RIS query modes 'J' and 'W'.
  
 ## Quick Links
-**TODO**
+* [Kount RIS SDK .NET doc|https://kount.github.io/kount-ris-dotnet-sdk/dotnetdoc]
+* [Integration tests|https://github.com/Kount/kount-ris-dotnet-sdk]
 
 ## Other Kount RIS SDK implementations
 Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside .NET, Java and PHP are supported.
