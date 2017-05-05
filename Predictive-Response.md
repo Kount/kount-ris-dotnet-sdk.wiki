@@ -12,7 +12,7 @@ required RIS keys.
 The basic syntax is: `UDF[~K!_label]="foo"`
 `~K!_` is the prefix, `label` is the desired field for which you want a response, such as `SCOR` or `ERRO`, and after the equal sign (`=`), enter the specific value you want returned. The `~K!_` prefix is required to trigger the UDF to become a predictive response field.
  
-* Example 1:
+* **Example 1**:
 You want to send in a request that will result in a Kount Score of `18`, an Auto Decision of `E`, and a `601 System Error` code.
  
 *Request*:
@@ -23,11 +23,10 @@ You want to send in a request that will result in a Kount Score of `18`, an Auto
 ```
 *Response*:
 ```
-    SCOR=18
     AUTO=E
     ERRO=601
 ```
-* Example 2:
+* **Example 2**:
 You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Decline` and a `GEOX` of `Nigeria`.
  
 *Request*:
@@ -42,7 +41,7 @@ You want to pass in a request that will result in a Kount Score of `42`, an Auto
     AUTO=D
     GEOX=NG
 ```
-* Example 3:
+* **Example 3**:
 You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Review`.
  
 *Request*:
