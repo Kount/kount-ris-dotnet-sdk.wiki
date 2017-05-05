@@ -39,6 +39,7 @@
     * [[Description|Data-Collector#feature-description]]
     * [[Data Collector Requirements|Data-Collector#requirements]]
   * [[Session-related Parameters|Session-related-Parameters]]
+  * [[Predictive Response|Predictive-response]]
   * [[List of supported payment types|Payment-Types]]
   * [[RIS Payment Encryption Options|Advanced#ris-payment-encryption-options]]
 * [[ Logging|Logging ]]

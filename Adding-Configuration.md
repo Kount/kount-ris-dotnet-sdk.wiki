@@ -4,7 +4,7 @@ It's important to configure the SDK with your credentials, and other information
 
 Before you make your RIS call, you need to have received (or created) the following data from Kount:
 * Merchant ID, 6-digit integer, referenced as `Ris.MerchantId` in code snippets
-* URL for (test) RIS calls
+* URL for (test) RIS calls as `Ris.Url`
 * API key, a Alpha/Numeric key used for authentication, `Ris.API.Key`
 * Hashing SALT phrase used to encrypt sensitive data, `Ris.Khash.Salt`
 
@@ -26,7 +26,7 @@ correctly before using the SDK. A sample file is shown below.
     <!--
     Secret Phrase used in hashing method
     -->
-    <add key="Ris.Khash.Salt" value="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" />
+    <add key="Ris.Khash.Salt" value="Salt phrase set here" />
     <!--
     RIS connect timeout value  measured in milliseconds. Recommended value
     is 30000 (30 seconds).

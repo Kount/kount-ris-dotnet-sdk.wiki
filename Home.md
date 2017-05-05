@@ -15,11 +15,15 @@ On these pages, we present in simple steps the installation, configuration and u
     * SALT phrase configurable as a setting(key-value) in `app.config`.
     Set `Ris.Khash.Salt` in your `app.config` file for this to work.
 
+* Version `6.4.2` changes, 04/06/2017
+    * Minor improvements for integration tests logging
+    * Fixed build issue with docFX (*ver 2.16.2*) and Visual Studio install Path   
+
 * Version `6.4.0` changes, 03/30/2017
     * Secure communication between client and server now using **TLS v1.2**
     * Added `Power Shell` scripts for easier compilation, build, unit and integration tests, .net documentation generation, and packaging
     * General source code improvements and modernization
-    * Using `DocFX` documentation generation tool (*ver. 2.16.0*) for API reference. 
+    * Using `DocFX` documentation generation tool (*ver. 2.15.5*) for API reference. 
     * General .net framework enhancements to 4.5 (.NET framework 4.5 or later is recommended).
 
 * Version `6.3.0` changes, 02/24/2015
