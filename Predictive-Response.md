@@ -13,18 +13,17 @@ The basic syntax is: `UDF[~K!_label]="foo"`
 `~K!_` is the prefix, `label` is the desired field for which you want a response, such as `SCOR` or `ERRO`, and after the equal sign (`=`), enter the specific value you want returned. The `~K!_` prefix is required to trigger the UDF to become a predictive response field.
  
 * **Example 1**:
-You want to send in a request that will result in a Kount Score of `18`, an Auto Decision of `E`, and a `601 System Error` code.
+You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Review`.
  
 *Request*:
 ```
-    UDF[~K!_SCOR]=18
-    UDF[~K!_AUTO]=E
-    UDF[~K!_ERRO]=601
+    UDF[~K!_SCOR]=42
+    UDF[~K!_AUTO]=R
 ```
 *Response*:
 ```
-    AUTO=E
-    ERRO=601
+    SCOR=42
+    AUTO=R
 ```
 * **Example 2**:
 You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Decline` and a `GEOX` of `Nigeria`.
@@ -42,17 +41,18 @@ You want to pass in a request that will result in a Kount Score of `42`, an Auto
     GEOX=NG
 ```
 * **Example 3**:
-You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Review`.
+You want to send in a request that will result in a Kount Score of `18`, an Auto Decision of `E`, and a `601 System Error` code.
  
 *Request*:
 ```
-    UDF[~K!_SCOR]=42
-    UDF[~K!_AUTO]=R
+    UDF[~K!_SCOR]=18
+    UDF[~K!_AUTO]=E
+    UDF[~K!_ERRO]=601
 ```
 *Response*:
 ```
-    SCOR=42
-    AUTO=R
+    AUTO=E
+    ERRO=601
 ```
 
 You can use UDF overrides to pass in an unlimited number of mock requests but all of the fields you pass in that are not overrides must be valid. In the response, all of the other elements, besides the UDF overrides will be the default values, including `MODE` and `MERC`.
