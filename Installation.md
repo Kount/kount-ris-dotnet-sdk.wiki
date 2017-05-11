@@ -25,7 +25,7 @@ for Windows and Windows Server.
 > As seen in image above in the folder structure there are two > integration tests module:
 >    
 >    * **pre-configuration** (`KountRisTest`) - no need any additional settings in app.config.
->        those tests are runned by first call of `build_sdk.bat` 
+>        Those tests are runned every time `build_sdk.bat`is called. 
 >    
 >    * **post-configuration** (`KountRisConfigTest`) - configuration-dependent tests.
 > It meens, that we [[need additional settings in app.config|  Adding-Configuration#configuration-prerequisites-and-requirements]].
