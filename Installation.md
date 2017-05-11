@@ -20,7 +20,20 @@ for Windows and Windows Server.
 
 
 ## Steps
-![Kount](images/folder-structure.jpg)
+![Kount](images/folder-structure-tests.jpg)
+
+> As seen in image above in the folder structure there are two > integration tests module:
+>    
+>    * **pre-confin** (`KountRisTest`) - no need any additional settings in app.config.
+>        those tests are runned by first call of `build_sdk.bat` 
+>    
+>    * **post-config** (`KountRisConfigTest`) - configuration-dependent tests.
+> It meens, that we [[need additional settings in app.config|  Adding-Configuration#configuration-prerequisites-and-requirements]].
+>        Every time you run `build_sdk.bat`, the build process checks for required settings.
+>        In case any setting missed or not set correctly a message appears(see below image).
+
+![Kount](images/check-config-message.jpg)        
+
 1. **Option 1**: Run `build_sdk.bat` under `builds` folder (*see image above*).
     Before running `build_sdk.bat` change *paths settings* in `zipBuild.ps1`(PS script file) 
     according to the installed VS version.
