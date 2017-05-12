@@ -22,7 +22,7 @@ for Windows and Windows Server.
 ## Steps
 ![Kount](images/folder-structure-tests.jpg)
 
-> As seen in image above in the folder structure there are two > integration tests module:
+> As seen in image above in the folder structure there are two integration tests modules:
 >    
 >    * **pre-configuration** (`KountRisTest`) - no need any additional settings in app.config.
 >        Those tests are runned every time `build_sdk.bat`is called. 
