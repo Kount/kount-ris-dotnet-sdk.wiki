@@ -1,4 +1,4 @@
-[[images/logo_kount.png]]  
+[[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]  
 **Welcome to the SDK .NET wiki!**
 
 On these pages, we present in simple steps the installation, configuration and usage of the SDK..
