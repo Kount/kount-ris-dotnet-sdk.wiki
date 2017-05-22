@@ -5,4 +5,4 @@ If you do not want to use GitHub repo, you can grab the **SDK zip** that contain
 2. Follow build steps in the section [[How to build|Installation]].
 
 ## Next Step
-* [[Samples | Samples]]
+* [[ Adding Configuration | Adding-Configuration ]] 

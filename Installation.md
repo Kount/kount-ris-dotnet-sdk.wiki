@@ -62,4 +62,4 @@ for Windows and Windows Server.
 
 ---
 ## Next Step
-* [[Samples|Samples]]
+* [[ Adding Configuration | Adding-Configuration ]] 
