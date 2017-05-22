@@ -11,7 +11,7 @@ On these pages, we present in simple steps the installation, configuration and u
 
 ## Update Log
 
-* Version `6.5.0-SNAPSHOT`, mm/dd/yyyy
+* Version `6.5.0` changes, mm/dd/yyyy
     * SALT phrase configurable as a app setting(key/value) in `app.config`.
     Set `Ris.Khash.Salt` in your `app.config` file for this to work.
     * Update `docfx.console` to version *2.16.8*
