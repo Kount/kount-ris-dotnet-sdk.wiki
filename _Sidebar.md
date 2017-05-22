@@ -12,7 +12,8 @@
     * [[ `C#` Example for RIS | Making-First-Call#c-example-for-ris ]]
     * [[ Explanation | Making-First-Call#explanation-of-the-request ]]
 * [[Response description]] 
-* [[SDK Integration Tests|SDK-Integration-Tests]]   
+* [[SDK Integration Tests|SDK-Integration-Tests]]  
+* [[Connection Troubleshooting|Connection-Troubleshooting]] 
 
 #### **Going deeper**
 
