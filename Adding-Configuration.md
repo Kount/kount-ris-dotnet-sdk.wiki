@@ -49,6 +49,11 @@ correctly before using the SDK. A sample file is shown below.
     located. This directory must already exist.
     -->
     <add key="LOG.SIMPLE.PATH" value="C:\Logs" />
+    <!--
+    Optional setting. When is `ON` and SIMPLE logging is enabled, measure overall client 
+    request elapsed time in milliseconds and logging result. Default value is `OFF`.
+    -->
+    <add key="LOG.SIMPLE.ELAPSED" value="ON" />
   </appSettings>
 </configuration>
 ```
@@ -65,6 +70,7 @@ The table below describes the required static settings found in the SDK:
 | `LOG.SIMPLE.LEVEL`| na    | If SIMPLE logging is enabled, this lists logging levels in order of decreasing severity: FATAL, ERROR, WARN, INFO, DEBUG    |`WARN`               |
 | `LOG.SIMPLE.FILE` | na    | Name of the log file for SIMPLE logging.    |`Kount-Ris-DotNet-SDK.log`               |
 | `LOG.SIMPLE.PATH`| na     | SimpleLogger log path. This is the directory where the log file will be located.    |`C:\Logs`               |
+| `LOG.SIMPLE.ELAPSED`| na     | When is `ON` and SIMPLE logging is enabled, measure overall client request time in milliseconds and logging result.    |`ON`               |
 
 
 > :information_source: If `LOG.SIMPLE.PATH` log path not exist, it'll be created dynamically.
