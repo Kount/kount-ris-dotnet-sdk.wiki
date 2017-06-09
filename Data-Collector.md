@@ -48,7 +48,7 @@ Add the following to the appSettings section of the Web.config file:
 
 ```xml
 <appSettings>
-    <add key="DC.Url" value="https://tst.kaptcha.com" />
+    <add key="DC.Url" value="https://beta.kaptcha.com" />
 </appSettings>
 ```
 

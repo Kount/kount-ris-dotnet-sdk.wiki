@@ -17,10 +17,15 @@ correctly before using the SDK. A sample file is shown below.
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <appSettings>
-    
+    <!--
+    Device Data Collector Service. HTTPS URL path to the company’s servers 
+    provided in boarding documentation from Kount.
+    -->
+    <add key="DC.Url" value="https://beta.kaptcha.com" />
+
     <add key="Ris.MerchantId" value="999666" />
      
-    <add key="Ris.Url" value="https://risk.test.kount.net" />
+    <add key="Ris.Url" value="https://risk.beta.kount.net" />
 
     <add key="Ris.API.Key" value="zI1NiJ9.eyJpc3MiOiI5OTk2NjYiLCJhdWQiOiJLb3VudC4xIiwiaWF0IjoxNDg4NTYzMzgzLCJz" />
     <!--
@@ -61,8 +66,9 @@ The table below describes the required static settings found in the SDK:
 
 | Data             | Size   | Description                                      |Example                |
 |:----------------:|:------:|:-------------------------------------------------|----------------------:|
+| `DC.Url`         | na     | HTTPS URL path to the company’s servers provided in boarding documentation from Kount. |`https://beta.kaptcha.com` |
 | `Ris.MerchantId` | 6      | Six digit identifier issued by Kount.            |999666                 |
-| `Ris.Url`        | na     | HTTPS URL path to the company’s servers provided in boarding documentation from Kount. |`https://risk.test.kount.net` |
+| `Ris.Url`        | na     | HTTPS URL path to the company’s servers provided in boarding documentation from Kount. |`https://risk.beta.kount.net` |
 | `Ris.API.Key`    | Varies | API Key value copied from clipboard - originating from API Key page within Agent Web Console. | Alpha/Numeric hashed value provided by Kount |
 | `Ris.Khash.Salt` | Varies | Secret Phrase used in hashing method. | String phrase provided by Kount |
 | `Ris.Connect.Timeout`| Varies | RIS connect timeout value  measured in milliseconds. | 30000 |
