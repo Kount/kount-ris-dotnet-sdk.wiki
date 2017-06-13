@@ -39,6 +39,7 @@ On these pages, we present in simple steps the installation, configuration and u
 ## Quick Links
 * [[Kount RIS SDK .NET documentation|Advanced]]
 * [[SDK integration tests|SDK-Integration-Tests]]
+* [[Nuget integration|https://www.nuget.org/packages/Kount.Net.RisSDK]]
 
 ## Other Kount RIS SDK implementations
 Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside .NET, Java and PHP are supported.

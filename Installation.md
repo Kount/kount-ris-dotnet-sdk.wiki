@@ -1,9 +1,13 @@
-There are two ways to install .NET SDK: 
+There are tree ways to install .NET SDK: 
 
 * **Clone or download** from:
     * [[GitHub - SDK repository|https://github.com/Kount/kount-ris-dotnet-sdk]]
 * **Download the .net zipped package**, you could do that by following Direct Download instructions:
     * [[Using Direct Download|Installation-Direct-Download]]
+* **Nuget package**, run the following command in the `Package Manager Console`   
+```ps
+PM> Install-Package Kount.Net.RisSDK
+```  
 
 How to build?
 =============
