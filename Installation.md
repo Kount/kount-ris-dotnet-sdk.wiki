@@ -1,4 +1,4 @@
-There are tree ways to install .NET SDK: 
+There are three ways to install .NET SDK: 
 
 * **Clone or download** from:
     * [[GitHub - SDK repository|https://github.com/Kount/kount-ris-dotnet-sdk]]
