@@ -23,7 +23,7 @@ Just run from `PowerShell console`:
 ```ps
 PS> $PSVersiontable
 ```
-![Kount](images/check-config-message.jpg) 
+![Kount](images/check-ps-version.jpg) 
 
 > :information_source: Installing Visual Studio you get PowerShell installation.
 
