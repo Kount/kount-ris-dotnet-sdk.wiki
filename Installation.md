@@ -18,7 +18,12 @@ How to build?
     *  [[DocFX|https://dotnet.github.io/docfx/index.html]] is documentation generation tool for API reference.
 3. [[Visual Studio 2013 or above(2015 or 2017)|https://www.visualstudio.com/downloads/]]
 4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
-for Windows and Windows Server.
+for Windows and Windows Server. If you have already PowerShell installed, check if its version is at least 4.0. or above, if not you have to update it.
+Just run from `PowerShell console`:
+```ps
+PS> $PSVersiontable
+```
+![Kount](images/check-config-message.jpg) 
 
 > :information_source: Installing Visual Studio you get PowerShell installation.
 
