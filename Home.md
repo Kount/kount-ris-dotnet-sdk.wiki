@@ -11,6 +11,10 @@ On these pages, we present in simple steps the installation, configuration and u
 
 ## Update Log
 
+* Version `6.5.1` changes, 06/12/2017
+    * Excluding development dependencies of `docfx.console` in `Nuget package`.
+    * More payment types are added: `Apple Pay, BPAY, Carte Bleue, ELV, Green Dot MoneyPak, GiroPay, Interac, Mercade Pago, Neteller, Single Euro Payments, Poli, Skrill/Moneybookers, Sofort, Token`. 
+
 * Version `6.5.0` changes, 05/26/2017
     * SALT phrase configurable as a app setting(key/value) in `app.config`.
     Set `Ris.Khash.Salt` in your `app.config` file for this to work.
