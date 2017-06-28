@@ -43,7 +43,8 @@ The Client Collector SDK allows the data collection process to be triggered by a
 All *Kount Access JavaScript* is namespaced under the ka *JavaScript* object. To start using the Client Collector SDK, create a new ClientSDK object: `var client=new ka.ClientSDK();`
  
 Available methods in the ka.ClientSDK object:
-| Method       | Description                                                           |
+
+| Method       | Description                                                                                         |
 |:-------------|:----------------------------------------------------------------------------------------------------|
 |**className**	| Sets the class to be used by `autoLoadEvents()`  |
 |**autoLoadEvents()**	| Automatically load events to trigger the data collection process. This will wire all elements with a class equal to the property className that also have a data-event attribute. After the first event fires and the data collection process begins, no further events will have an effect.  |
