@@ -29,8 +29,8 @@ Add the `<script>` tag and an `<img>` tag to the web page where you want to trig
 Below is an example for the sandbox02 environment where the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
 
 ```html 
-<script type=’text/javascript’ src=’https: //sandbox02.kaxsdc.com/collect/sdk? m=123456&s=abcdefg12345abababab123456789012’> </script>
-<img src=’https: //sandbox02.kaxsdc.com/logo.gif?m=123456&s=abcdefg12345abababab123456789012’ />
+<script type=’text/javascript’ src=’https://sandbox02.kaxsdc.com/collect/sdk?m=123456&s=abcdefg12345abababab123456789012’> </script>
+<img src=’https://sandbox02.kaxsdc.com/logo.gif?m=123456&s=abcdefg12345abababab123456789012’ />
 ```
 > :information_source: The script tag will not affect the UI with its placement. The logo.gif is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
