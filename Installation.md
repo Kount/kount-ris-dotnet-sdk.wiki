@@ -15,7 +15,7 @@ How to build?
 ## Prerequisites
 1. [[.NET Framework 4.5|https://www.microsoft.com/en-us/download/details.aspx?id=30653]] or above (Kount RIS .NET SDK dependency)
 2. [[.NET Framework 4.6|https://www.microsoft.com/en-us/download/details.aspx?id=48130]] (docFX dependency)
-    *  [[DocFX|https://dotnet.github.io/docfx/index.html]] is documentation generation tool for API reference.
+    *  [[DocFX|https://dotnet.github.io/docfx/index.html]] is a documentation generation tool for API reference.
 3. [[Visual Studio 2013 or above(2015 or 2017)|https://www.visualstudio.com/downloads/]]
 4. [[PowerShell|https://msdn.microsoft.com/en-us/powershell]] is an automation platform and scripting language 
 for Windows and Windows Server. If you already have PowerShell installed, check if its version is at least 4.0. or above, if not you have to update it([[upgrade PowerShell|https://msdn.microsoft.com/en-us/powershell/wmf/5.1/install-configure]]).
@@ -31,15 +31,15 @@ PS> $PSVersiontable
 ## Steps
 ![Kount](images/folder-structure-tests.jpg)
 
-> As seen in image above in the folder structure there are two integration tests modules:
+> As seen in the image above in the folder structure there are two integration tests modules:
 >    
->    * **pre-configuration** (`KountRisTest`) - no need any additional settings in app.config.
->        Those tests are runned every time `build_sdk.bat`is called. 
+>    * **pre-configuration** (`KountRisTest`) - no need for any additional settings in app.config.
+>        Those tests are running every time as `build_sdk.bat. 
 >    
 >    * **post-configuration** (`KountRisConfigTest`) - configuration-dependent tests.
-> It meens, that we [[need additional settings in app.config|  Adding-Configuration#configuration-prerequisites-and-requirements]].
+> It means, that we [[need additional settings in app.config|  Adding-Configuration#configuration-prerequisites-and-requirements]].
 >        Every time you run `build_sdk.bat`, the build process checks for required settings.
->        In case any setting missed or not set correctly a message appears(see below image).
+>        In case any setting is missed or not set correctly a message appears(see below image).
 
 ![Kount](images/check-config-message.jpg)        
 
