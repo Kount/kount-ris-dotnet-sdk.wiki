@@ -40,7 +40,7 @@ The Client Collector SDK allows the data collection process to be triggered by a
 
 ### Namespace & ka.ClientSDK Object
  
-All `*Kount Access JavaScript*` is namespaced under the `*ka JavaScript*` object. To start using the Client Collector SDK, create a new ClientSDK object: `var client=new ka.ClientSDK();`
+All `Kount Access JavaScript` is namespaced under the `ka JavaScript` object. To start using the Client Collector SDK, create a new ClientSDK object: `var client=new ka.ClientSDK();`
  
 Available methods in the ka.ClientSDK object:
 
