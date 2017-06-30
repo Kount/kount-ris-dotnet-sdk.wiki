@@ -21,7 +21,7 @@ is also included in `KountRisSDK` project.
 
     <add key="Ris.MerchantId" value="999666" />
      
-    <add key="Ris.Url" value="https://risk.beta.kount.net" />
+    <add key="Ris.Url" value="https://risk.test.kount.net" />
 
     <add key="Ris.API.Key" value="zI1NiJ9.eyJpc3MiOiI5OTk2NjYiLCJhdWQiOiJLb3VudC4xIiwiaWF0IjoxNDg4NTYzMzgzLCJz" />
     <!--
