@@ -1,7 +1,7 @@
 
 ### Data Collector
  
-The *Kount Data Collector* runs in the background at a sub second level while the user is logging into the website via a web clients or browser (see section below) or via a mobile app (**iOS or Android**). Here are the standard requirements for any Data Collection event.
+The *Kount Data Collector* runs in the background while the user is logging into the website via a web clients or browser (see section below) or via a mobile app (**iOS or Android**). Here are the standard requirements for any Data Collection event.
  
 > :information_source: The Risk Inquiry Service is designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a merchant independent of the Access Inquiry Service.
 
@@ -34,26 +34,26 @@ Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR
 ```
 > :information_source: The `script` tag will not affect the UI with its placement. The `logo.gif` is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
+> :information_source: DATA_COLLECTOR can be found at sandbox02.kaxsdc.com for the test environment and prod01.kaxsdc.com for the Production environment.
+
 ### Creating the kaxsdc Class (Responsible for Triggering Data Collection)
  
-The Client Collector SDK allows the data collection process to be triggered by any number of events. The default event is page load. These events can be configured by adding the kaxsdc class and `data-event=‘<event>’` to an HTML element. The kaxsdc class is configurable using the Client Collector SDK. 
+The Client Collector SDK data collection process is triggered by the 'load' data-event. This gives the collector the most available time to complete its work.  The collection is bound to the page load event by adding the kaxsdc class and data-event=‘load’ to an HTML element, such as the HTML body or a div. (Code example below.)
 
 ### Namespace & `ka.ClientSDK` Object
  
-All Kount Access JavaScript is namespaced under the `ka` JavaScript object. It is required to have the above `script` tag into your page, it will import the Client Collector SDK. To start using the Client Collector SDK, create a new `ClientSDK` object: `var client = new ka.ClientSDK();`
+The Kount collector JavaScript is namespaced under the ka JavaScript object. It is required to have the above /collect/sdk script tag into your page, which will import the Client Collector SDK. To start using the Client Collector SDK, create a new ClientSDK object: var client = new ka.ClientSDK(); (Code example below.)
  
 Available methods in the ka.ClientSDK object:
 
 | Method       | Description                                                                                         |
 |:-------------|:----------------------------------------------------------------------------------------------------|
-|**className**	| Sets the class to be used by `autoLoadEvents()`  |
-|**autoLoadEvents()**	| Automatically load events to trigger the data collection process. This will wire all elements with a class equal to the property className that also have a data-event attribute. After the first event fires and the data collection process begins, no further events will have an effect.  |
-|**collectData()**	| Manually initiates the data collection process instead of waiting for an event to be loaded using the autoLoadEvents() method.  |
-|**setupCallback(config)**	| A client programmable callback system that allows the client to execute custom code at certain points in the data collection process. This method allows a merchant to add a callback function to be called at a specified life-cycle hook. A merchant can pass a JavaScript object containing one or more life cycle hooks with a function pointer or an anonymous function to be executed.<br/>List of hooks (in order of firing):<br/><ul><li> `collect-begin` - Triggers when the collection starts.<br/><li> `collect-end` - Triggers when the collection ends.<br/></ul>When executed, the callback function is passed a JavaScript object containing the following properties:<br/><ul><li> `MercSessId` – The merchant provided session.<br/><li>`MerchantId` – The merchant Id.</ul>|
+|**autoLoadEvents()**	| Attaches the collection process to be automatically triggered by the page elements load event with the className “kaxsdc.”  |
+|**setupCallback(config)**	| (OPTIONAL) A client programmable callback system that allows the client to execute custom code at certain points in the data collection process. This method allows a merchant to add a callback function to be called at a specified life-cycle hook. A merchant can pass a JavaScript object containing one or more life cycle hooks with a function pointer or an anonymous function to be executed.<br/>List of hooks (in order of firing):<br/><ul><li> `collect-begin` - Triggers when the collection starts.<br/><li> `collect-end` - Triggers when the collection ends.<br/></ul>When executed, the callback function is passed a JavaScript object containing the following properties:<br/><ul><li> `MercSessId` – The merchant provided session.<br/><li>`MerchantId` – The merchant Id.</ul>|
 
 #### Code Example:
 
- This code will fire an alert when the process reaches the `collect-begin` hook
+This code collects device information on page load and includes the option to fire an alert when the process reaches the collect-begin and collect-end hooks.
 
 ```html 
 <html>
@@ -66,6 +66,7 @@ Available methods in the ka.ClientSDK object:
       .
       <script type='text/javascript'>
         var client=new ka.ClientSDK();
+        // OPTIONAL
         client.setupCallback(
             {
                 // fires when collection has finished
@@ -89,7 +90,7 @@ Available methods in the ka.ClientSDK object:
                     }
             }
         );
-        // The auto load looks for the default, an element with the 'kaxsdc' class and
+        // The auto load looks for an element with the 'kaxsdc' class and
         // data-event equal to a DOM event (load in this case). Data collection begins
         // when that event fires on that element--immediately in this example
         client.autoLoadEvents();
@@ -97,45 +98,7 @@ Available methods in the ka.ClientSDK object:
    </body>
 </html>
 ```
-#### Alternative Integration Examples
- 
-For maximum efficiency in data collection, initiating data collection when the body loads is best. However, if your use-case demands that data collection is initiated by a different event, then this example may be helpful.
 
-```html 
-<html>
-    <body>
-        <button class='mycustomclass' data-event='click'>Click Me!</button>
-      <script type='text/javascript'>
-        var client=new ka.ClientSDK();
-        // notice the use of the custom class
-        client.className = 'mycustomclass';
-        client.autoLoadEvents();
-      </script>
-    </body>
-</html>
-```
-
-#### Another Optional Example to use if you would rather not wait, then just call collectData()
- 
-```html 
-<html>
-    <body>
-      <script type='text/javascript'>
-        var client=new ka.ClientSDK();
-        client.setupCallback(
-            {
-                // fires when collection has finished
-                'collect-end':
-                    function(params) {
-                    location.href = 'http: //example.com/loginpage';
-                    }
-            }
-        );
-        client.collectData();
-      </script>
-    </body>
-</html>
-```
 
 ### SDK for Native Mobile Apps (iOS and Android)
  
