@@ -11,7 +11,7 @@ The Session ID is the identifier for the collection event and is specific to the
  
 * Data Collector should be run once for each user’s session within the web browser.
 * Session ID field `name = sessionId`
-* Session ID values must be exactly 32 character length and must be alpha-numeric values `(0-9, a-z or A-Z)`. Dashes `(-)` and underscores `(_)` are acceptable.
+* Session ID values should be 32 character length and must be alpha-numeric values `(0-9, a-z or A-Z)`. Dashes `(-)` and underscores `(_)` are acceptable.  Session ID values of less than 32 characters will be accepted, but it is strongly recommended to use a 32 character value.
 * Session IDs must be unique per request. They must be unique forever, they may not be recycled.
 * Script tag parameter `value = s` Example: `s=abcdefg12345abababab123456789012.`
  
