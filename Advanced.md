@@ -5,7 +5,7 @@ A couple of SDK-related tools also are worth mentioning. Those are instruments f
 * [[Request types|Request-Types-and-Parameters#request-types]] -- all request types supported by the Kount RIS SDK and their designation
 * [[Session-related parameters|Session-related parameters]] -- parameters used to track the changes for a given purchase
 * [[List of supported payment types|Payment types]]
-* [[Data Collector Tool|Data Collector]]
+* [[Data Collector Tool|Kount-Data-Collector]]
 * [[Troubleshooting|Troubleshooting]]
 
 ## RIS Payment Encryption Options
