@@ -4,11 +4,11 @@ Each Kount client, upon negotiating an NDA, is going to receive the following co
 * RIS server URL
 * Merchant ID
 * API key
-* SALT phrase used in encrypting sensitive data.
+* Confing Key used in encrypting sensitive data.
 
-### Setting SALT phrase
+### Setting Confing Key
 
-In order to run the set of integration tests, it is required to correctly configure the SALT phrase as a 
+In order to run the set of integration tests, it is required to correctly configure the Confing Key as a 
 key/value pair *appSeting* in `App.Config` file(see [[ Adding Configuration | Adding-Configuration#instructions ]]). 
 
 ### Basic Connectivity Test
@@ -19,4 +19,4 @@ Settings that need to be modified are:
 * Ris.Url
 * Ris.API.Key
 
-The SALT phrase for encrypting sensitive data is set as described [[above|SDK-Integration-Tests#setting-salt-phrase]].
+The Confing Key phrase for encrypting sensitive data is set as described [[above|SDK-Integration-Tests#setting-confing-key]].

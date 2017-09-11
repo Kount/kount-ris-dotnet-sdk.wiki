@@ -6,7 +6,9 @@ Before you make your RIS call, you need to have received (or created) the follow
 * Merchant ID, 6-digit integer, referenced as `Ris.MerchantId` in code snippets
 * URL for (test) RIS calls as `Ris.Url`
 * API key, a Alpha/Numeric key used for authentication, `Ris.API.Key`
-* Hashing SALT phrase used to encrypt sensitive data, `Ris.Khash.Salt`
+* An additional configuration key used within the SDK, `Ris.Config.Key`
+
+:warning: If characters like `"`, `\``, or `'` are present in the configuration key value, those need to be escaped on the command line.
 
 ## Instructions
 In your **`.config`** file (an `App.config` or `Web.config`) you should add basic configuration settings under `appSettings` section
@@ -25,9 +27,9 @@ is also included in `KountRisSDK` project.
 
     <add key="Ris.API.Key" value="zI1NiJ9.eyJpc3MiOiI5OTk2NjYiLCJhdWQiOiJLb3VudC4xIiwiaWF0IjoxNDg4NTYzMzgzLCJz" />
     <!--
-    Secret Phrase used in hashing method
+    Confing Key used in hashing method
     -->
-    <add key="Ris.Khash.Salt" value="Salt phrase set here" />
+    <add key="Ris.Config.Key" value="Confing Key set here" />
     <!--
     RIS connect timeout value  measured in milliseconds. Recommended value
     is 30000 (30 seconds).
@@ -65,7 +67,7 @@ The table below describes the required static settings found in the SDK:
 | `Ris.MerchantId` | 6      | Six digit identifier issued by Kount.            |999666                 |
 | `Ris.Url`        | na     | HTTPS URL path to the company’s servers provided in boarding documentation from Kount. |`https://risk.beta.kount.net` |
 | `Ris.API.Key`    | Varies | API Key value copied from clipboard - originating from API Key page within Agent Web Console. | Alpha/Numeric hashed value provided by Kount |
-| `Ris.Khash.Salt` | Varies | Secret Phrase used in hashing method. | String phrase provided by Kount |
+| `Ris.Config.Key` | Varies | Config Key used in hashing method. | String key provided by Kount |
 | `Ris.Connect.Timeout`| Varies | RIS connect timeout value  measured in milliseconds. | 30000 |
 | `LOG.LOGGER`     | na     | Specifies which logger to use: SIMPLE or NOP.    |`SIMPLE`               |
 | `LOG.SIMPLE.LEVEL`| na    | If SIMPLE logging is enabled, this lists logging levels in order of decreasing severity: FATAL, ERROR, WARN, INFO, DEBUG    |`WARN`               |
