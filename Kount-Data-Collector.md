@@ -26,23 +26,23 @@ Add the `<script>` tag and an `<img>` tag to the web page where you want to trig
 |**merchantId**	| `m`	|six digit Merchant ID number issued by Kount  |
 |**sessionId**	| `s`	|32 character session id; see Session ID Discussion above for more information  |
 
-Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR` and the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
+Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR_URL`.  This URL will be supplied by your Kount Client Success Manager.  The Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` in the example are placeholder values.  The "m" value will also be supplied by Kount.  The "s" value will be the dynamic session of your customer and should be a variable value.
 
 ```html 
-<script type='text/javascript' src='https://DATA_COLLECTOR/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
-<img src='https://DATA_COLLECTOR/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
+<script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
+<img src='https://DATA_COLLECTOR_URL/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
 ```
 > :information_source: The `script` tag will not affect the UI with its placement. The `logo.gif` is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
-> :information_source: DATA_COLLECTOR can be found at sandbox02.kaxsdc.com for the test environment and prod01.kaxsdc.com for the Production environment.
+> :information_source: DATA_COLLECTOR can be found at tst.kaptcha.com/ for the test environment and ssl.kaptcha.com for the Production environment.
 
 ### Creating the kaxsdc Class (Responsible for Triggering Data Collection)
  
-The Client Collector SDK data collection process is triggered by the 'load' data-event. This gives the collector the most available time to complete its work.  The collection is bound to the page load event by adding the kaxsdc class and data-event=‘load’ to an HTML element, such as the HTML body or a div. (Code example below.)
+The Client Collector SDK data collection process is triggered by the 'load' data-event. This gives the collector the most available time to complete its work.  The collection is bound to the page load event by adding the kaxsdc class and `data-event=‘load’` to an HTML element, such as the HTML body or a div. (Code example below.)
 
 ### Namespace & `ka.ClientSDK` Object
  
-The Kount collector JavaScript is namespaced under the ka JavaScript object. It is required to have the above /collect/sdk script tag into your page, which will import the Client Collector SDK. To start using the Client Collector SDK, create a new ClientSDK object: var client = new ka.ClientSDK(); (Code example below.)
+The Kount collector JavaScript is namespaced under the ka JavaScript object. It is required to have the above /collect/sdk script tag into your page, which will import the Client Collector SDK. To start using the Client Collector SDK, create a new ClientSDK object: `var client = new ka.ClientSDK();` (Code example below.)
  
 Available methods in the ka.ClientSDK object:
 
@@ -55,21 +55,60 @@ Available methods in the ka.ClientSDK object:
 
 This code collects device information on page load and includes the option to fire an alert when the process reaches the collect-begin and collect-end hooks.
 
+Note the following:
+* To get domain information, please contact your Kount representative
+* The Content Security Policy has been added to the header
+* The load event has been added to the class kaxsdc in the BODY - this may be attached to a different html element
+* The ka.ClientSDK is set to autorun when kaxsdc class loads 
+
 ```html 
 <html>
    .
+<head>
+<!-- Following is for Content Security Policy - For more information, please see that 
+     section within this wiki --> 
+   .
+<meta http-equiv="Content-Security-Policy" content="img-src https://*.DOMAIN.com; 
+script-src 'unsafe-inline' https://*.DOMAIN.com; child-src https://*.DOMAIN.com">
    .
    .
+</head>
+   .
+   .
+   <!-- Adding the data-event=load to the class kaxsdc will start the Client in the autoload.  
+        Note - this may be added to different data elements like a div -->
+      .
    <body class='kaxsdc' data-event='load'>
       .
       .
+   <!-- Get the Collector SDK.  In the example, `DATA_COLLECTOR_URL`, 'm=123456' and 
+        s=abcdefg12345abababab123456789012 are placeholder values.  Both 
+        DATA_COLLECTOR_URL and the "m" values will be supplied by your Kount Client 
+        Success Manager.  The "s" value will be the dynamic session of your customer 
+        and should be a variable representing the customer's current session ID.  -->
+ 
+   <script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?m=123456&
+      s=abcdefg12345abababab123456789012'> </script>
+   <img src='https://DATA_COLLECTOR_URL/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
       .
+      .
+      .
+      <!-- The following script starts the ClientSDK for the collection.  -->
+      <!-- Optionally elements are the callbacks for when the collection starts and when the
+           collection ends.  These callbacks can be useful if a business wants to be sure 
+           that the collection has completed before asking for a risk evaluation (or to know 
+           that a risk evaluation is being made with or without a complete set of 
+           information)  --> 
+
       <script type='text/javascript'>
         var client=new ka.ClientSDK();
-        // OPTIONAL
+ 
+       // OPTIONAL
         client.setupCallback(
             {
-                // fires when collection has finished
+                // fires when collection has finished - this example would not enable the 
+                // login button until collection has completed
+
                 'collect-end':
                     function(params) {
                         // enable login button
@@ -77,7 +116,8 @@ This code collects device information on page load and includes the option to fi
                         loginButton.removeAttribute('disabled');
                         // now user can login and navigate away from the page
                     },
-                // fires when collection has started
+                // fires when collection has started. 
+
                 'collect-begin':
                     function(params) {
                         // add hidden form element to post session id
@@ -90,9 +130,12 @@ This code collects device information on page load and includes the option to fi
                     }
             }
         );
+        // END OPTIONAL SECTION
+
         // The auto load looks for an element with the 'kaxsdc' class and
         // data-event equal to a DOM event (load in this case). Data collection begins
         // when that event fires on that element--immediately in this example
+
         client.autoLoadEvents();
       </script>
    </body>
