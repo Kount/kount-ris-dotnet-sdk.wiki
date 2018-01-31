@@ -26,7 +26,7 @@ Add the `<script>` tag and an `<img>` tag to the web page where you want to trig
 |**merchantId**	| `m`	|six digit Merchant ID number issued by Kount  |
 |**sessionId**	| `s`	|32 character session id; see Session ID Discussion above for more information  |
 
-Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR_URL`.  This URL will be supplied by your Kount Client Success Manager.  The Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` in the example are placeholder values.  The "m" value will also be supplied by Kount.  The "s" value will be the dynamic session of your customer and should be a variable value.
+Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR_URL`.This URL will either be **tst.kaptcha.com** for testing, or **ssl.kaptcha.com** for production.  The Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` in the example are placeholder values.  The "m" value will also be supplied by Kount.  The "s" value will be the dynamic session of your customer and should be a variable value.
 
 ```html 
 <script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
@@ -68,8 +68,8 @@ Note the following:
 <!-- Following is for Content Security Policy - For more information, please see that 
      section within this wiki --> 
    .
-<meta http-equiv="Content-Security-Policy" content="img-src https://*.DOMAIN.com; 
-script-src 'unsafe-inline' https://*.DOMAIN.com; child-src https://*.DOMAIN.com">
+<meta http-equiv="Content-Security-Policy" content="img-src https://*.kaptcha.com; 
+script-src 'unsafe-inline' https://*.kaptcha.com; child-src https://*.kaptcha.com">
    .
    .
 </head>
