@@ -30,9 +30,7 @@ Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR
 
 ```html 
 <script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
-<img src='https://DATA_COLLECTOR_URL/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
 ```
-> :information_source: The `script` tag will not affect the UI with its placement. The `logo.gif` is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
 > :information_source: DATA_COLLECTOR can be found at tst.kaptcha.com/ for the test environment and ssl.kaptcha.com for the Production environment.
 
@@ -89,7 +87,6 @@ script-src 'unsafe-inline' https://*.kaptcha.com; child-src https://*.kaptcha.co
  
    <script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?m=123456&
       s=abcdefg12345abababab123456789012'> </script>
-   <img src='https://DATA_COLLECTOR_URL/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
       .
       .
       .
