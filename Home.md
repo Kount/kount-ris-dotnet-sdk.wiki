@@ -4,7 +4,7 @@
 On these pages, we present in simple steps the installation, configuration and usage of the SDK.
 
 ## Important Prerequisite
-For a complete Kount integration you will need to include the Device Data Collector as well as the RIS post.  It's recommended that you code for the Device Data Collector first.  More information can be found [here](https://github.com/Kount/kount-ris-dotnet-sdk/wiki/Kount-Data-Collector). 
+For a complete Kount integration you will need to include the Device Data Collector as well as the RIS post.  It's recommended that you code for the Device Data Collector first.  More information can be found [here](https://github.com/Kount/Kount.github.io/wiki/Data-Collector). 
 
 Review the [Technical Specifications Guide](http://kount.github.io/ris-sdk/specguide696.pdf).
 
